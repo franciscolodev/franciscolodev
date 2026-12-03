@@ -1,4 +1,4 @@
-# Hi, I'm Francisco López 👋
+# Hi, I'm Francisco López <img src="./assets/wave.svg" width="28" height="28" alt="Waving hand" />
 
 ### Full Stack Developer · Founder at CuartoSoft
 
